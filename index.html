@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CoskLoader | Minecraft server management</title>
+  <meta name="description" content="A self-hosted web dashboard and browser side panel for managing Minecraft Java servers alongside Crafty Controller.">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#10171b;color:#ecf5f0;font:16px/1.65 system-ui,sans-serif}
+    main{max-width:960px;margin:auto;padding:clamp(24px,6vw,72px) 22px}
+    header{padding:4vw 0 36px;border-bottom:1px solid #34454a}
+    small,strong{color:#7be4b5;font-weight:650}
+    h1,h2{line-height:1.12;letter-spacing:-.04em;margin:14px 0}
+    h1{font-size:clamp(32px,10vw,92px)}
+    h2{font-size:26px}
+    p,li{color:#c0cfd1;max-width:68ch}
+    header p{font-size:clamp(18px,2.5vw,23px);max-width:55ch}
+    section{margin:34px 0}
+    ol{padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:14px;list-style:none}
+    li{background:#19252b;border:1px solid #2b3c44;border-radius:14px;padding:22px}
+    strong{display:block;margin-bottom:8px}
+    footer{border-top:1px solid #34454a;padding-top:16px;color:#a0b5bb;font-size:14px}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <small>Personal project · In development</small>
+      <h1>CoskLoader</h1>
+      <p>Manage Minecraft Java servers alongside Crafty Controller from a self-hosted web dashboard or a browser side panel.</p>
+    </header>
+    <section>
+      <h2>From modpack to server</h2>
+      <ol>
+        <li><strong>01 &nbsp; Choose a pack</strong>Browse Modrinth or import a CurseForge server ZIP or an installed launcher folder.</li>
+        <li><strong>02 &nbsp; Review the files</strong>Check the loader, inspect configs and datapacks, and review mods with uncertain server support.</li>
+        <li><strong>03 &nbsp; Choose a server</strong>Use an existing server or name a new one, set its port and RAM, and confirm installation.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Why I built it</h2>
+      <p>I run Minecraft servers at home. I wanted to see which files a pack would add and which server would receive them before committing to an installation. CoskLoader brings those checks together with server logs, file listings and performance readings.</p>
+    </section>
+    <section>
+      <h2>Planned CurseForge integration</h2>
+      <p>The goal is to browse compatible releases, check dependencies and download files where authors permit third-party distribution. Restricted files would link back to their original CurseForge pages.</p>
+    </section>
+    <footer>Independent project. This public overview is separate from the private server dashboard. It uses no analytics, cookies or external scripts.</footer>
+  </main>
+</body>
+</html>
